@@ -1,1 +1,1 @@
-# hinasing97-crtl.github.io
+# hinasing97-ctrl.github.io
